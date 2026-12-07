@@ -96,6 +96,3 @@ scripts/build-images.mjs   ← portrait/share-image pipeline (sharp)
 - **Play Intro:** Space pauses, ← and → change slides, Esc closes.
 - **Project and resume overlays:** Esc closes.
 
-## Credits
-
-Template adapted from [Sushmita Dasari's "The Series" portfolio](https://github.com/Sushmitadasari/Portfolio_series).
