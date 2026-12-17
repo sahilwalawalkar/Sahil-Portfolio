@@ -3,6 +3,10 @@
 A cinematic, streaming-inspired portfolio for **Sahil Walawalkar**: Supply Chain Data Analyst working with SQL, Python, Power BI and generative AI.
 Every section is an episode, every project is an Original, and the whole site plays like a series.
 
+### ▶ [Watch it live → sahilwalawalkar.github.io/Sahil-Portfolio](https://sahilwalawalkar.github.io/Sahil-Portfolio/)
+
+[![Live Site](https://img.shields.io/badge/Live%20Site-Visit%20Portfolio-E50914?style=for-the-badge&logo=github)](https://sahilwalawalkar.github.io/Sahil-Portfolio/)
+
 > A personal portfolio with a fictional streaming-platform look. It is not affiliated with Netflix or any other streaming service and uses none of their logos.
 
 ## Run it locally
@@ -24,6 +28,8 @@ npm run preview
 ```
 
 The static site is written to `dist/` and can be deployed as-is to Vercel, Netlify, GitHub Pages or any static host.
+
+**Live deployment:** https://sahilwalawalkar.github.io/Sahil-Portfolio/ (GitHub Pages)
 
 ## Updating the content
 
