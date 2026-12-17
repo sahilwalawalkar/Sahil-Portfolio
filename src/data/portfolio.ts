@@ -24,11 +24,11 @@ export const profile = {
     linkedin: 'https://www.linkedin.com/in/sahilwalawalkar/',
     github: 'https://github.com/sahilwalawalkar',
   },
-  resumePdf: '/assets/Sahil_Walawalkar_Resume.pdf',
-  resumeFileName: 'Sahil_Walawalkar_Resume.pdf',
-  portrait: {
-    src: '/assets/portrait-720.webp',
-    srcSet: '/assets/portrait-420.webp 420w, /assets/portrait-720.webp 720w, /assets/portrait-1100.webp 1100w',
+  resumePdf: `${import.meta.env.BASE_URL}assets/Sahil_Walawalkar_Resume.pdf`,
+resumeFileName: 'Sahil_Walawalkar_Resume.pdf',
+portrait: {
+  src: `${import.meta.env.BASE_URL}assets/portrait-720.webp`,
+  srcSet: `${import.meta.env.BASE_URL}assets/portrait-420.webp 420w, ${import.meta.env.BASE_URL}assets/portrait-720.webp 720w, ${import.meta.env.BASE_URL}assets/portrait-1100.webp 1100w`,
     alt: 'Portrait of Sahil Walawalkar',
   },
   interests: ['Intelligent Automation', 'Digital Transformation', 'AI-Powered Business Innovation'],
