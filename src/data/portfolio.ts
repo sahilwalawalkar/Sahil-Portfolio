@@ -303,6 +303,7 @@ export const projects: Project[] = [
       { value: '339', label: 'players profiled' },
       { value: '20', label: 'Premier League clubs' },
       { value: '132', label: 'scouting fields' },
+      { value: '5', label: 'interactive workspaces' },
     ],
     github: 'https://github.com/sahilwalawalkar/FootballScoutingAI',
     palette: { from: '#120822', via: '#3d1a6e', to: '#07060c', accent: '#b98bff' },
@@ -705,12 +706,12 @@ export const topPicks: TopPick[] = [
   { label: 'Biggest impact', title: '$80K–$100K', detail: 'Estimated annualized loss avoidance', palette: jade },
   { label: 'Experience', title: '4+ Years', detail: 'Target • Tata Consultancy Services', palette: ocean },
   { label: 'The AI Original', title: 'Student Support AI', detail: 'RAG with page-level citations', palette: violet },
+  { label: 'Sports intelligence', title: 'ScoutVision AI', detail: '339 players • similarity modeling • recruitment dashboards', palette: violet },
   { label: 'Forecast accuracy', title: '11.87% WAPE', detail: 'SupplyPulse', palette: amber },
   { label: 'BI credential', title: 'PL-300', detail: 'Microsoft Power BI Data Analyst', palette: amber },
   { label: 'Cloud credential', title: 'AWS Data Engineer', detail: 'Associate', palette: ocean },
   { label: 'Automation', title: '−30% manual work', detail: 'ETL & reporting automation at TCS', palette: jade },
   { label: 'Leadership', title: 'Distinguished Medal', detail: 'UMass Dartmouth, 2025', palette: crimson },
-  { label: 'Education', title: 'MS Data Science', detail: 'UMass Dartmouth • GPA 3.84', palette: violet },
 ];
 
 /** Slides for the "▶ Play Intro" cinematic sequence. */
@@ -737,7 +738,7 @@ export const introSlides: IntroSlide[] = [
   {
     kicker: 'Projects',
     title: `${projects.length} Originals`,
-    lines: ['SupplyPulse: 91,250 records, 11.87% WAPE', 'Student Support AI: RAG with citations', 'Tokyo Olympics: Azure + Databricks pipeline', 'Fraud detection: ROC-AUC 0.81 → 0.99'],
+    lines: ['ScoutVision AI: 339-player recruitment intelligence', 'SupplyPulse: 91,250 records, 11.87% WAPE', 'Student Support AI: RAG with citations', 'Fraud detection: ROC-AUC 0.81 → 0.99'],
   },
   {
     kicker: 'Education',
